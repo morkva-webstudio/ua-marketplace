@@ -18,8 +18,8 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: morkvawrs-plugin.php
-msgid "UA Marketplaces – Rozetka & Prom.ua XML Feeds for WooCommerce"
-msgstr "UA Marketplaces – XML-фіди Rozetka і Prom.ua для WooCommerce"
+msgid "morkva UA Marketplaces – Rozetka & Prom.ua XML Feeds"
+msgstr "morkva UA Marketplaces – XML-фіди Rozetka і Prom.ua"
 
 #. Plugin URI of the plugin
 #: morkvawrs-plugin.php

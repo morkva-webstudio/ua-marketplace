@@ -90,12 +90,12 @@ if ( ! class_exists( 'MRKV_UAMP_SIDEBAR' ) ) {
 		private static function free_plugins(): array {
 			return array(
 				'morkva-ua-shipping'     => array( 'morkva UA Shipping', __( 'Nova Poshta, Ukrposhta and Rozetka Delivery shipping', 'ua-marketplace' ) ),
-				'mrkv-nova-post'         => array( 'morkva Nova Post', __( 'Nova Post shipping', 'ua-marketplace' ) ),
+				'mrkv-nova-post'         => array( 'morkva Nova Post Integration', __( 'Nova Post shipping', 'ua-marketplace' ) ),
 				'checkbox'               => array( 'morkva Checkbox Integration', __( 'e-receipts with Checkbox', 'ua-marketplace' ) ),
 				'mrkv-vchasno-kasa'      => array( 'morkva Vchasno Kasa Integration', __( 'e-receipts with Vchasno.Kasa', 'ua-marketplace' ) ),
-				'mrkv-monobank-extended' => array( 'morkva Plata by Mono Extended', __( 'Monobank card payments', 'ua-marketplace' ) ),
-				'mrkv-liqpay-extended'   => array( 'morkva LiqPay Extended', __( 'PrivatBank LiqPay card payments', 'ua-marketplace' ) ),
-				'morkva-novapay'         => array( 'morkva NovaPay', __( 'NovaPay payments', 'ua-marketplace' ) ),
+				'mrkv-monobank-extended' => array( 'morkva Payment Gateway for Plata by Mono', __( 'Monobank card payments', 'ua-marketplace' ) ),
+				'mrkv-liqpay-extended'   => array( 'morkva Payment Gateway for LiqPay', __( 'PrivatBank LiqPay card payments', 'ua-marketplace' ) ),
+				'morkva-novapay'         => array( 'morkva Payment Gateway for NovaPay', __( 'NovaPay payments', 'ua-marketplace' ) ),
 				'morkva-buy-one-click'   => array( 'morkva Quick Order Button', __( 'one-click order button', 'ua-marketplace' ) ),
 				'morkva-product-video'   => array( 'morkva Product Video', __( 'videos in product galleries', 'ua-marketplace' ) ),
 				'mrkv-review-reminder'   => array( 'morkva Product Review Reminder', __( 'reminds customers to review their purchases', 'ua-marketplace' ) ),
