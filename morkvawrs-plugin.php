@@ -6,7 +6,6 @@
  * Version:           2.0.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
- * Tested up to:      7.1
  * Requires Plugins:  woocommerce
  * Author:            morkva
  * Author URI:        https://morkva.co.ua
