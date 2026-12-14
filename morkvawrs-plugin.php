@@ -3,7 +3,7 @@
  * Plugin Name:       morkva UA Marketplaces – Rozetka & Prom.ua XML Feeds
  * Plugin URI:        https://morkva.co.ua/shop/ua-marketplaces-pro/
  * Description:       XML feeds for Rozetka and Prom.ua from your WooCommerce catalog, generated in the background in small batches.
- * Version:           2.0.0
+ * Version:           2.1.0
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -50,7 +50,7 @@ if ( mrkv_uamp_free_is_pro_active() ) {
 	return;
 }
 
-define( 'MRKV_UAMP_VERSION', '2.0.0' );
+define( 'MRKV_UAMP_VERSION', '2.1.0' );
 define( 'MRKV_UAMP_FILE', __FILE__ );
 define( 'MRKV_UAMP_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MRKV_UAMP_URL', plugin_dir_url( __FILE__ ) );
