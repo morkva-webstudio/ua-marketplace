@@ -1,4 +1,4 @@
-﻿﻿=== UA Marketplaces – Rozetka & Prom.ua XML Feeds for WooCommerce ===
+﻿﻿=== morkva UA Marketplaces – Rozetka & Prom.ua XML Feeds ===
 Contributors: bandido
 Tags: rozetka, prom
 Requires at least: 6.5

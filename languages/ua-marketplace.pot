@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: morkvawrs-plugin.php
-msgid "UA Marketplaces – Rozetka & Prom.ua XML Feeds for WooCommerce"
+msgid "morkva UA Marketplaces – Rozetka & Prom.ua XML Feeds"
 msgstr ""
 
 #. Plugin URI of the plugin
