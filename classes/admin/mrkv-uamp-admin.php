@@ -31,6 +31,8 @@ if ( ! class_exists( 'MRKV_UAMP_ADMIN' ) ) {
 			add_action( 'admin_menu', array( $this, 'menu' ), 60 );
 			// Not admin_init: menu.php refuses an unregistered page slug before admin_init fires.
 			add_action( 'admin_page_access_denied', array( $this, 'redirect_legacy_pages' ) );
+			// WordPress 7.2+: an unregistered page slug gets "page does not exist" (404) instead of "access denied".
+			add_action( 'wp_admin_page_not_found', array( $this, 'redirect_legacy_pages' ) );
 			add_action( 'admin_enqueue_scripts', array( $this, 'assets' ) );
 			add_action( 'admin_notices', array( $this, 'migration_notice' ) );
 			add_action( 'admin_post_mrkv_uamp_feed', array( $this, 'handle_feed_action' ) );
