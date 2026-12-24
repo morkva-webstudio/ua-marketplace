@@ -4,7 +4,7 @@ Tags: rozetka, prom
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -125,6 +125,9 @@ With Polylang the Prom.ua feed is built in the site language. Two languages (`na
 4. Product-level settings
 
 == Changelog ==
+
+= 2.0.1 =
+* [hotfix] fixed legace-page support
 
 = 2.0.0 =
 * Rewritten from scratch. Feeds are built in the background in short steps, so large catalogs no longer hit server time limits.
